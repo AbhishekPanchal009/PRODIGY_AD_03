@@ -71,9 +71,40 @@ class _MyHomePageState extends State<MyHomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('StopWatch'),
+        title: Text('StopWatch',style: TextStyle(color: Colors.white),),
+        backgroundColor: Colors.blue,
       ),
-      body: Center(),
+      body: Container(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Center(
+              child: Text(formatTime(mill),
+              style: TextStyle(
+                  fontSize: 36,
+                fontWeight: FontWeight.bold
+              ),
+              ),
+            ),
+            SizedBox(
+              height: 30,
+            ),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                ElevatedButton(onPressed: (){pauseTimer();},
+                    child: Text('Pause')
+                ),
+                ElevatedButton(onPressed: (){startTimer();}, 
+                    child: Text('Start')
+                ),
+                ElevatedButton(onPressed: (){resetTimer();}, 
+                    child: Text('Reset'))
+              ],
+            )
+          ],
+        ),
+      ),
     );
   }
 }
