@@ -70,9 +70,10 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white,
       appBar: AppBar(
         title: Text('StopWatch',style: TextStyle(color: Colors.white),),
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.orange,
       ),
       body: Container(
         child: Column(
@@ -81,7 +82,8 @@ class _MyHomePageState extends State<MyHomePage> {
             Center(
               child: Text(formatTime(mill),
               style: TextStyle(
-                  fontSize: 36,
+                color: Colors.grey[500],
+                  fontSize: 70,
                 fontWeight: FontWeight.bold
               ),
               ),
@@ -93,12 +95,24 @@ class _MyHomePageState extends State<MyHomePage> {
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
                 ElevatedButton(onPressed: (){pauseTimer();},
+                    style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.orange,
+                        foregroundColor: Colors.white
+                    ),
                     child: Text('Pause')
                 ),
-                ElevatedButton(onPressed: (){startTimer();}, 
+                ElevatedButton(onPressed: (){startTimer();},
+                    style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.orange,
+                        foregroundColor: Colors.white
+                    ),
                     child: Text('Start')
                 ),
-                ElevatedButton(onPressed: (){resetTimer();}, 
+                ElevatedButton(onPressed: (){resetTimer();},
+                    style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.orange,
+                        foregroundColor: Colors.white
+                    ),
                     child: Text('Reset'))
               ],
             )
