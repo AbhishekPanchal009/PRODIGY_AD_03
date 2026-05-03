@@ -82,9 +82,10 @@ class _MyHomePageState extends State<MyHomePage> {
             Center(
               child: Text(formatTime(mill),
               style: TextStyle(
-                color: Colors.grey[500],
+                color: Colors.orangeAccent,
                   fontSize: 70,
-                fontWeight: FontWeight.bold
+                fontWeight: FontWeight.w600,
+                letterSpacing: 2
               ),
               ),
             ),
@@ -97,21 +98,33 @@ class _MyHomePageState extends State<MyHomePage> {
                 ElevatedButton(onPressed: (){pauseTimer();},
                     style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.orange,
-                        foregroundColor: Colors.white
+                        foregroundColor: Colors.white,
+                      padding: EdgeInsets.symmetric(horizontal: 25, vertical: 15),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(30)
+                      )
                     ),
                     child: Text('Pause')
                 ),
                 ElevatedButton(onPressed: (){startTimer();},
                     style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.orange,
-                        foregroundColor: Colors.white
+                        foregroundColor: Colors.white,
+                      padding: EdgeInsets.symmetric(horizontal: 25, vertical: 15),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(30)
+                      )
                     ),
                     child: Text('Start')
                 ),
                 ElevatedButton(onPressed: (){resetTimer();},
                     style: ElevatedButton.styleFrom(
                         backgroundColor: Colors.orange,
-                        foregroundColor: Colors.white
+                        foregroundColor: Colors.white,
+                      padding: EdgeInsets.symmetric(horizontal: 25, vertical: 15),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(30)
+                      )
                     ),
                     child: Text('Reset'))
               ],
